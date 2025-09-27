@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:wifi_scan/wifi_scan.dart';
 // import 'package:permission_handler/permission_handler.dart'; // تم التعليق لإزالة شروط الأذونات المعقدة
-<<<<<<< HEAD
+
 import 'details.dart';
-=======
+
 import 'details.dart';
 
 class NetworksPage extends StatefulWidget {
@@ -22,4 +22,4 @@ class _NetworksPageState extends State<NetworksPage> {
     super.initState();
     _scanNetworks();
   }
->>>>>>> ntwork
+
