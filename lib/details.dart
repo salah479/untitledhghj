@@ -8,3 +8,13 @@ class DetailsPage extends StatefulWidget {
   @override
   State<DetailsPage> createState() => _DetailsPageState();
 }
+class _DetailsPageState extends State<DetailsPage> {
+  @override
+  void initState() {
+    super.initState();
+    if (widget.selectedNetwork != null) {
+      print("DetailsPage initState: Received SSID: ${widget.selectedNetwork!.ssid}");
+    } else {
+      print("DetailsPage initState: No network selected.");
+    }
+  }
