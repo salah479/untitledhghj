@@ -95,6 +95,7 @@ class _NetworksPageState extends State<NetworksPage> {
             textAlign: TextAlign.center,
             style: const TextStyle(color: Colors.red, fontSize: 16),
           ),
+
         ),
       )
           : networks.isEmpty // تم تعديل هذا الشرط قليلاً
