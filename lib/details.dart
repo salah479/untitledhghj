@@ -8,6 +8,7 @@ class DetailsPage extends StatefulWidget {
   @override
   State<DetailsPage> createState() => _DetailsPageState();
 }
+<<<<<<< HEAD
 class _DetailsPageState extends State<DetailsPage> {
   @override
   void initState() {
@@ -155,3 +156,5 @@ class _DetailsPageState extends State<DetailsPage> {
 }
 
 
+=======
+>>>>>>> ntwork

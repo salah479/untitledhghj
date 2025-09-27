@@ -24,6 +24,9 @@ class _NetworksPageState extends State<NetworksPage> {
   }
 
 
+
+
+
   Future<void> _scanNetworks() async {
     if (!mounted) return;
     setState(() {
@@ -99,6 +102,10 @@ class _NetworksPageState extends State<NetworksPage> {
             textAlign: TextAlign.center,
             style: const TextStyle(color: Colors.red, fontSize: 16),
           ),
+
+
+
+
         ),
       )
           : networks.isEmpty // تم تعديل هذا الشرط قليلاً
