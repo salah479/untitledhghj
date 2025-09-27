@@ -13,7 +13,9 @@ class _DetailsPageState extends State<DetailsPage> {
   void initState() {
     super.initState();
     if (widget.selectedNetwork != null) {
-      print("DetailsPage initState: Received SSID: ${widget.selectedNetwork!.ssid}");
+      print("DetailsPage initState: Received SSID: ${widget.selectedNetwork!
+          .ssid}");
     } else {
       print("DetailsPage initState: No network selected.");
     }
+  }
