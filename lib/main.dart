@@ -76,3 +76,19 @@ class HomePage extends StatelessWidget {
     ),
     ),
     ),
+    Padding(
+    padding: const EdgeInsets.all(20),
+    child: Column(
+    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+    children: [
+    Container( // هذا الـ Container قد يكون غير ضروري إذا لم يكن له تنسيق خاص
+    child: Stack(
+    children: [
+
+    Container(
+    width: 300,
+    child: Icon(Icons.wifi, color: Colors.white, size: 60),
+    )
+    ],
+    ),
+    ),
