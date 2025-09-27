@@ -58,3 +58,21 @@ class HomePage extends StatelessWidget {
               ],
             ),
         ),
+
+
+      appBar: AppBar(
+        title: const Text("  فحص الشبكات اللاسلكية", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25,color: Colors.white)),
+        backgroundColor: Colors.deepPurpleAccent,
+        centerTitle: true,
+      ),
+      body: Stack( // <--- استخدام Stack هنا
+          children: <Widget>[
+      // الطبقة الخلفية: الصورة
+      Container(
+      decoration: BoxDecoration(
+          image: DecorationImage(
+          image: AssetImage("assets/img.png"), // <-- مسار الصورة
+      fit: BoxFit.cover, // لجعل الصورة تملأ المساحة
+    ),
+    ),
+    ),
