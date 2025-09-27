@@ -92,3 +92,26 @@ class HomePage extends StatelessWidget {
     ],
     ),
     ),
+      ElevatedButton.icon(
+        icon: const Icon(Icons.wifi),
+        label: const Text("عرض الشبكات القريبة", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+        onPressed: () {
+          Navigator.push(context, MaterialPageRoute(builder: (context) => const NetworksPage()));
+        },
+        style: ElevatedButton.styleFrom(minimumSize: const Size(double.infinity, 60), backgroundColor: Colors.black45),
+      ),
+      // ...
+      SizedBox(height: 20),
+      ClipRRect(
+        borderRadius: BorderRadius.circular(12.0), // يمكنك تعديل هذا الرقم
+        child: Image.asset('assets/img_1.png'),
+      ),
+// ...
+    ],
+    ),
+    ),
+          ],
+      ),
+    );
+  }
+}
