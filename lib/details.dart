@@ -18,3 +18,23 @@ class _DetailsPageState extends State<DetailsPage> {
       print("DetailsPage initState: No network selected.");
     }
   }
+  @override
+  Widget build(BuildContext context) {
+    if (widget.selectedNetwork == null) {
+      return Scaffold(
+        appBar: AppBar(
+          title: const Text("تفاصيل الشبكة"),
+          backgroundColor: Colors.teal,
+        ),
+        body: const Center(
+          child: Padding(
+            padding: EdgeInsets.all(20),
+            child: Text(
+              "لم يتم تحديد شبكة.",
+              style: TextStyle(fontSize: 18, color: Colors.grey),
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ),
+      );
+    }
