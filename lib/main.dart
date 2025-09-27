@@ -21,3 +21,9 @@ class MyApp extends StatelessWidget {
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    // ThemeData theme = Theme.of(context); // TODO: You'll need to manage theme state
+    // bool isDarkMode = theme.brightness == Brightness.dark; // TODO: Connect to your theme state
+
