@@ -9,3 +9,13 @@ class NetworksPage extends StatefulWidget {
   @override
   State<NetworksPage> createState() => _NetworksPageState();
 }
+class _NetworksPageState extends State<NetworksPage> {
+  List<WiFiAccessPoint> networks = [];
+  bool _isLoading = false;
+  String _scanError = "";
+
+  @override
+  void initState() {
+    super.initState();
+    _scanNetworks();
+  }
