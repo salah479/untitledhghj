@@ -7,3 +7,4 @@ class DetailsPage extends StatefulWidget {
 
   @override
   State<DetailsPage> createState() => _DetailsPageState();
+}
