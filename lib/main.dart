@@ -42,3 +42,19 @@ class HomePage extends StatelessWidget {
                 color: Colors.white,
                 fontSize: 24,
               ),
+            ),
+            ),
+                ListTile(
+                  leading: Icon(Icons.brightness_6),
+                  title: const Text('theam',style: TextStyle(fontSize: 17,),),
+                  trailing: Switch(
+                    value: true,
+                    onChanged: (bool value) {
+
+                    },
+                  ),
+                ),
+                // You can add other Drawer items here
+              ],
+            ),
+        ),
