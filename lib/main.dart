@@ -27,3 +27,18 @@ class HomePage extends StatelessWidget {
     // ThemeData theme = Theme.of(context); // TODO: You'll need to manage theme state
     // bool isDarkMode = theme.brightness == Brightness.dark; // TODO: Connect to your theme state
 
+    return Scaffold(
+        drawer: Drawer(
+            child: ListView( // Using ListView to easily add more items later
+              padding: EdgeInsets.zero,
+              children: <Widget>[
+            const DrawerHeader(
+            decoration: BoxDecoration(
+              color: Colors.deepPurpleAccent,
+            ),
+            child: Text(
+              'Settings',
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 24,
+              ),
