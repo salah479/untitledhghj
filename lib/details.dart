@@ -154,4 +154,4 @@ class _DetailsPageState extends State<DetailsPage> {
   }
 }
 
->>>>>>> details
+
