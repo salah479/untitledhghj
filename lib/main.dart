@@ -2,10 +2,7 @@ import 'package:flutter/material.dart';
 import 'home.dart';
 import 'package:flutter/material.dart';
 import 'networks.dart';
-import 'package:flutter/material.dart';
-import 'package:wifi_scan/wifi_scan.dart';
-// import 'package:permission_handler/permission_handler.dart'; // تم التعليق لإزالة شروط الأذونات المعقدة
-import 'details.dart';
+
 
 main() => runApp(const MyApp());
 class MyApp extends StatelessWidget {
